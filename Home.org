@@ -19,55 +19,55 @@ Connect to the OEM URL. Your browser will likely show a security exception (the 
 #+LaTeX: \clearpage
 Click on the lower yellow triangle to expose the 'Add Exception...' button:
 #+CAPTION: Untrusted Connection showing 'Add Exception...' Button
-[[file:images/Browser_Certificate_2.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Browser_Certificate_2.png]]
 #+LaTeX: \clearpage
 Add the exception by clicking the 'Add Exception...' button:
 #+CAPTION: Add Security Exception
-[[file:images/Browser_Certificate_3.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Browser_Certificate_3.png]]
 #+LaTeX: \clearpage
 And then clicking the 'Confirm Security Exception' button. This will then take you to the OEM login window:
 #+CAPTION: OEM Login
-[[file:images/Screenshot-Login-OracleEnterpriseManager-MozillaFirefox.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Screenshot-Login-OracleEnterpriseManager-MozillaFirefox.png]]
 #+LaTeX: \clearpage
 ** Oracle Enterprise Manager GUI setup
 Login to OEM by accessing the OEM URL and using the name/password pair of 'sysman/Welcome1'. This will show you an 'Accessibility Preferences' page (this is *not* actually the page you'll first see! However the initial page is very similar, so hopefully this image is sufficient!):
 #+CAPTION: Accessibility Preferences
-[[file:images/Accessibility_Preference.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Accessibility_Preference.png]]
 #+LaTeX: \clearpage
 Select the preferences for you (if any), and then OK. Your preferences are now set up and you will be taken to the 'OEM Welcome' Screen:
 #+CAPTION: OEM Welcome Screen
-[[file:images/OEM_Welcome_Screen.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/OEM_Welcome_Screen.png]]
 #+LaTeX: \clearpage
  (If you need to change these preferences you can do so using the menu Sysman -> Accessibility option)
 #+CAPTION: OEM Change Accessibility Menu
- [[file:images/OEM_Change_Accessibility.png]]
+ [[https://github.com/TobyHFerguson/Davenport/wiki/images/OEM_Change_Accessibility.png]]
 #+LaTeX: \clearpage
 ** Software Library
 Bare Metal Provisioning, when run using the GUI (it can be run using the command line too), requires that at least two components be setup in the Software Library. These two components are an Operating System Component, and a Disk Component. These components will be referenced later during specific executions of BMP.
 
 Use menu option Enterprise -> Provisioning and Patching -> Software Library to access the Software library:
 #+CAPTION: OEM Software Library Access
-[[file:images/OEM_Software_Library_Access.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/OEM_Software_Library_Access.png]]
 
 This will take you to the Software Library:
 #+CAPTION: OEM Software Library
-[[./images/Software_Library_1.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Software_Library_1.png]]
 #+LATEX: \clearpage
 
 *** Operating System Component
 To create an Operating System Component right click on the 'Components' line in the Software Library, and select the 'Create Entity -> Bare Metal Provisioning' menu option:
 #+CAPTION: Bare Metal Provisioning Menu Option
-[[./images/Software_Library_BMP_Menu.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Software_Library_BMP_Menu.png]]
 #+LATEX: \clearpage
 
 This will provide a Create Entity pop-up showing the 'Operating System' to be created:
 #+CAPTION: Create Entity (Operating System) pop-up
-[[./images/Create_Entity_BMP_OS.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_Entity_BMP_OS.png]]
 #+LATEX: \clearpage
 
 Select 'Continue', and you'll be taken to Step 1 (of 4) of the 'Create Operating System' wizard:
 #+CAPTION: Create OS (Step 1)
-[[./images/Create_OS_1.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_OS_1.png]]
 #+LATEX: \clearpage
 
 Provide a name and (optional) description and hit 'Next' to get to Step 2. In Step 2 use the following settings:
@@ -81,14 +81,14 @@ Provide a name and (optional) description and hit 'Next' to get to Step 2. In St
 (OEM has already been configured with a Named Credential (ROOT_NC) with this user/password pair)
 
 #+CAPTION: Create OS (Step 2)
-[[./images/Create_OS_2.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_OS_2.png]]
 #+LATEX: \clearpage
 (Note - a user =oracle=, primary group =oinstall=, secondary group =dba= is automatically constructed by the BMP installer).
 
 Hit 'OK' and 'Next' to move to Step 3:
 
 #+CAPTION: Create OS (Step 3)
-[[./images/Create_OS_3.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_OS_3.png]]
 #+LATEX: \clearpage
 
 Set the following Enterprise Manager Agent Properties:
@@ -123,45 +123,45 @@ sed -i -e '/requiretty$/s/^/#/' -e'/visiblepw$/s/!//'  /etc/sudoers
 #+END_SRC
 (Note that I log the post install actions so that I can trace errors later if necessary).
 #+CAPTION: Postinstall Wizard
-[[./images/Create_OS_3_Postinstall.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_OS_3_Postinstall.png]]
 The final Create OS Wizard screen should look like this:
 #+CAPTION: Create OS (Step 3) With Properties Updated
-[[./images/Create_OS_3_Updated.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_OS_3_Updated.png]]
 #+LATEX: \clearpage
 
 Hit 'Next' to get to Step 4 (Review):
 #+CAPTION: Create OS (Step 4)
-[[./images/Create_OS_4.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_OS_4.png]]
 #+LATEX: \clearpage
 
 Review the settings (you can go back and change them if you think you made a mistake). When satisfied hit 'Save and Upload' to save this component into the Software Library. 
 #+CAPTION: Create OS Completed
-[[./images/Create_OS_Completed.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_OS_Completed.png]]
 #+LATEX: \clearpage
 *** Disk Component
 Create a Disk Component by right clicking on the 'Components' line in the Software Library and selecting the 'Create Entity -> Bare Metal Provisioning' menu option:
 #+CAPTION: Bare Metal Provisioning Menu Option
-[[./images/Software_Library_BMP_Menu.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Software_Library_BMP_Menu.png]]
 #+LATEX: \clearpage
 
 This will provide a Create Entity pop-up showing the 'Operating System' to be created. Change the selection to 'Disk Layout':
 #+CAPTION: Create Entity (Disk Layout) pop-up
-[[./images/Create_Entity_BMP_DL.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_Entity_BMP_DL.png]]
 #+LATEX: \clearpage
 
 Hit 'Continue' to go to Step 1 (of 3) in the Create Disk Layout wizard.
 #+CAPTION: Create Disk Layout (Step 1)
-[[./images/Create_DL_1.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_DL_1.png]]
 #+LATEX: \clearpage
 
 Provide a name and (optional) description and hit 'Next' to move to Step 2 of the Disk Layout wizard:
 #+CAPTION: Create Disk Layout (Step 2)
-[[./images/Create_DL_2.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_DL_2.png]]
 #+LATEX: \clearpage
 
 Add a Disk Profile by selecting the appropriate 'Add' button, and create a disk named =sda= with a size of 15360 MB (15GB):
 #+CAPTION: Add New Hard Disk Profile
-[[./images/Add_New_Hard_Disk_Profile.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Add_New_Hard_Disk_Profile.png]]
 #+LATEX: \clearpage
 
 Add three partitions using the 'Add' button under 'Partition Configuration', configured thus:
@@ -172,41 +172,41 @@ Add three partitions using the 'Add' button under 'Partition Configuration', con
 | /dev/sda1   | swap             | swap        | false | 1024      |
 | /dev/sda2   | ext3             | /           | true  | 1         | 
 #+CAPTION: Partition Configuration
-[[./images/Partition_Configuration.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Partition_Configuration.png]]
 #+LATEX: \clearpage
 
 More complex disk layouts are possible, but for simplicity's sake we'll go with this basic layout. Select 'Next' to move to Step 3 of the Disk Layout wizard. Expanding the 'Configure' subsection will show the configuration that has been completed so far. Review it, go back to make changes if necessary:
 #+CAPTION: Create Disk Layout (Step 3)
-[[./images/Create_DL_3.png]]  
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_DL_3.png]]  
 #+LATEX: \clearpage
 
 Select 'Save and Upload' to be taken back to the Software Library:
 #+CAPTION: Create Disk Layout Component Completed
-[[./images/Create_DL_Completed.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Create_DL_Completed.png]]
 #+LATEX: \clearpage
 ** Bare Metal Provisioning Infrastructure
 Access the Bare Metal Provisioning wizard by selecting the Enterprise -> Provisioning and Patching -> Bare Metal Provisioning menu option:
 #+CAPTION: Bare Metal Provisioning Menu Option:
-[[./images/BMP_Menu_Option.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/BMP_Menu_Option.png]]
 #+LATEX: \clearpage
 This will take you to the initial BMP screen:
 #+CAPTION: BMP Initial Screen
-[[./images/BMP_1.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/BMP_1.png]]
 #+LATEX: \clearpage
 As indicated on that initial page no BMP can occur because one or more parts of the infrastructure have not been configured. 
 Select the 'Infrastructure' tab to begin the setup:
 #+CAPTION: Infrastructure Wizard
-[[./images/Infra_1.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Infra_1.png]]
 #+LATEX: \clearpage
 
 Add a Stage Server by selecting the appropriate 'Add' button to open up the 'Add Stage Server' wizard:
 #+CAPTION: 
-[[./images/Server_Add_1.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Server_Add_1.png]]
 #+LATEX: \clearpage
 
 Select the stage server by clicking on the magnifying glass on the right and then using the Select Targets wizard[fn:1: Alternatively, for the Stage Directory property, by selecting the magnifying glass on the 'Stage Directory' line you can open up the 'Remote File Browser' and thus select the directory using a wizard]:
 #+CAPTION: Stage Server Selection
-[[./images/Stage_server_selection.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Stage_server_selection.png]]
 #+LATEX: \clearpage
 
 This will bring you back to the 'Add Stage Server' wizard. Add the next two propeties manually:
@@ -238,12 +238,12 @@ Add an RPM Repository, using the following property values:
 
 When this process is completed the infrastructure page (with the 'Stage Server' expanded) should look like this:
 #+CAPTION: Infrastructure Setup Review
-[[./images/Infra_review.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Infra_review.png]]
 #+LATEX: \clearpage
 
 Returning to the 'Deployments' tab will finalize this setup and the previous warning will no longer be shown:
 #+CAPTION: Infrastructure Setup Completed
-[[./images/Infra_Complete.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/Infra_Complete.png]]
 #+LATEX: \clearpage
 ** Snapshot
 At this point it is good to perform a snapshot. This snapshot provides a recovery point that can be used as the start of all subsequent demos. It is important for an active system such as this to have a stable recovery point, and hence the need to halt all the VMs before taking the snapshot. This will ensure that restoring this recovery point will push all servers and services through an active reboot process, ensuring all ports are properly opened and bound etc. etc.
@@ -270,20 +270,20 @@ The MAC Address (in this case =08:00:27:4A:F8:9E=) will be needed during the nex
 ** Deploy an OS for provisioning
 Select the 'Provision' item in the Bare Metal Provisioning wizard, and choose 'Operating System'[fn:2: we will save this as a plan and, on subsequent operations, one can choose 'Using Saved Plan', which saves some keystrokes. However to do so requires that any previous deployments using the same plan name be removed, or the plan name to be changed]. This will take us to the Provision Operating System wizard, Step 1 of 8. Provide a simple name for this deployment, choose the correct OS type  and add the MAC address for the BMP machine that we got when we created the VM using =createBMP.sh=. The result should look something like this:
 #+CAPTION: Provision Operating System (Step 1)
-[[./images/POS_1.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/POS_1.png]]
 #+LATEX: \clearpage
 Select 'Next' to move to Step 2. Most of the fields are already filled out[fn:3: selecting the =Run Boot Server Pre-requisite checks' checkbox will cause a failure downstream: this check checks for a package that is no longer used], but you'll need to fill in the OS Component and Disk Layout Component configuration properties using the 'Search and Select: Entities' wizards available by selecting the appropriate magnifying glasses[fn:3: Note that if one has multiple versions of an entity the entities are sorted in ascending version number: the latest version is lowest in the wizard's entity table]. The end result should look something like:
 #+CAPTION: Provision Operating System (Step 2)
-[[./images/POS_2.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/POS_2.png]]
 #+LATEX: \clearpage
 
 Select 'Next' to move through subsequent steps. All of them have been pre-filled by the components we configured earlier. At Step 8 select 'Save As Plan' and provide a suitable name (I use 'OL6') - this will enable the current selections to be reused directly next time around. Then hit submit. A job will be submitted and the deployment will be provisioned in the background:
 #+CAPTION: BMP Confirmation
-[[./images/BMP_Confirmation.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/BMP_Confirmation.png]]
 #+LATEX: \clearpage
 Follow the link just under the confirmation window to see the procedure activity (you might like to change the 'View Data' item on the right hand side to 'Real Time: 30 second refresh' to get automatically update this screen to show what's going on. If all is successful you should get to this point:
 #+CAPTION: BMP Procedure Activity
-[[./images/BMP_Procedure_Activity.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/BMP_Procedure_Activity.png]]
 #+LATEX: \clearpage
 This means the tftp and stage server have been successfuly configured to PXE boot a server with the given MAC address, and thus to install on OS on that server.
 ** Provision the server via PXE boot
@@ -297,34 +297,34 @@ If you wish to go through the PXE boot process again then you need to do two thi
 *** Delete the BMP server from Enterprise Manager
 Select the menu option 'Targets -> All targets' to list all the targets:
 #+CAPTION: Selecting All Targets menu option:
-[[./images/all_targets.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/all_targets.png]]
 #+LATEX: \clearpage
 Select the =bmp.lab.net:3872' link:
 #+CAPTION: Selecting the 'bmp.lab.net:3872' link
-[[./images/bmp_link.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/bmp_link.png]]
 #+LATEX: \clearpage
 This will take you to the bmp agent page:
 #+CAPTION: BMP Agent
-[[./images/bmp_agent.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/bmp_agent.png]]
 #+LATEX: \clearpage
 Select the 'Agent -> Target Setup -> Agent Decommision' menu item to start the agent decommission process:
 #+CAPTION: Agent Decommission Menu Selection
-[[./images/agent_decomission.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/agent_decomission.png]]
 #+LATEX: \clearpage
 This will popup a confirmation:
 #+CAPTION: Agent Decommission Agent Down Confirmation
-[[./images/agent_decommission_popup.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/agent_decommission_popup.png]]
 #+LATEX: \clearpage
 Ignore the content of this popup and Press 'Continue' (because we're going to completely remove the host and the agent we don't need to stop the agent as requested by the popup). That'll take us to a list of monitored targets:
 #+CAPTION: Agent Decommision Targets List
-[[./images/agent_decommission_targets.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/agent_decommission_targets.png]]
 #+LATEX: \clearpage
 Hit 'Continue' in the top right corner. This will take you to a confirmation popup:
 #+CAPTION: Agent Decommission Target Delete Confirmation
-[[./images/agent_decommission_confirmation_popup.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/agent_decommission_confirmation_popup.png]]
 Accept the popup and you'll return to the 'All Targets' screen, with the =bmp= and =bmp:3872= links deleted:
 #+CAPTION: All Targets After Deleting BMP Agent
-[[./images/all_targets_no_bmp.png]]
+[[https://github.com/TobyHFerguson/Davenport/wiki/images/all_targets_no_bmp.png]]
 #+LATEX: \clearpage
 *** Swap the disks and reboot the BMP server
 This can be done via the VirtualBox GUI:
