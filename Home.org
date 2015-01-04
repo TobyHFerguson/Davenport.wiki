@@ -2,8 +2,7 @@
 * Overview
 Davenport is all about providing a simple means to setup Oracle Enterprise Manager to perform Bare Metal Provisioning for /demo/ purposes. It achieves this by using Vagrant and VirtualBox to provide a virtualized environment, and then provisioning several VMs within that environment to contain the required infrastructure. At the end of this process the user has access to an Oracle Enteprise Manager ready to go.
 
-This project requires that you have access to licensed Oracle software (the database and Enterprise Manager). So if you don't have a license then don't bother!
-
+This project requires that you have access to licensed Oracle software (the database and Enterprise Manager). They don't come cheap, and you absolutely need to have a license so that you can download the software.
 * Conventions used in this document
 Text to be typed in is shown in this face: =type me in=
 
