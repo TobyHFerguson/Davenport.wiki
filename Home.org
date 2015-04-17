@@ -18,7 +18,7 @@ Accessing OEM is through the OEM URL: =https://HOST:17802/em= where =HOST= is th
 Connect to the OEM URL. Your browser will likely show a security exception (the image below is shown using Firefox 31.2.0):
 #+CAPTION: Initial Untrusted Certificate Screen
 
-[[https://github.com/TobyHFerguson/Davenport/wiki/images/Browser_Certificate_1.png]]
+[[https:images/Browser_Certificate_1.png]]
 #+LaTeX: \clearpage
 Click on the lower yellow triangle to expose the 'Add Exception...' button:
 #+CAPTION: Untrusted Connection showing 'Add Exception...' Button
